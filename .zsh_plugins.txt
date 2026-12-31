@@ -1,4 +1,4 @@
-# Urutan penting: fzf-tab -> autosuggestions -> syntax-highlighting (terakhir)
+# Important order: fzf-tab -> autosuggestions -> syntax-highlighting (terakhir)
 mdumitru/git-aliases pin:c4cfe2cf5cf59a3da6bf3b735a20921a2c06c58d
 MichaelAquilina/zsh-you-should-use pin:5f3d129864ee4505043d88c3486224f1d75b692e
 Aloxaf/fzf-tab pin:24105b15714bfec37989ed5c5b6e60f572253019
