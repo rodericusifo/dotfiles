@@ -11,7 +11,7 @@ DOTFILES_REPO="${DOTFILES_REPO:-https://github.com/rodericusifo/dotfiles.git}"
 DOTFILES_BRANCH="main"
 ANTIDOTE_VERSION="v2.3.0"
 OH_MY_POSH_VERSION="v33.6.1"
-OPTIONAL_PACKAGES="fzf eza bat git-delta zoxide btop fastfetch fnm"
+OPTIONAL_PACKAGES="fzf eza bat git-delta zoxide btop fastfetch"
 
 warn() { echo "⚠️  $*" >&2; }
 
