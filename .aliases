@@ -4,3 +4,18 @@ alias aliasconfig="code ~/.aliases"
 alias exportconfig="code ~/.exports"
 alias dotfiles='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
 alias ff="fastfetch"
+
+# Git
+alias gst='git status'
+alias ga='git add'
+alias gcmsg='git commit -m'
+alias gco='git checkout'
+alias gcb='git checkout -b'
+alias gd='git diff'
+alias gl='git pull'
+alias gp='git push'
+alias glog='git log --oneline --decorate --graph'
+
+# Containers
+alias dco='docker compose'
+alias k='kubectl'

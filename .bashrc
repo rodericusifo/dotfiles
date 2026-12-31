@@ -75,15 +75,6 @@ fi
 # CUSTOM SHARED CONFIGURATIONS (DOTFILES)
 # ==========================================
 
-# Load shared exports & aliases
-[ -f "$HOME/.exports" ] && source "$HOME/.exports"
-[ -f "$HOME/.aliases" ] && source "$HOME/.aliases"
-
-# FNM Initialization for Bash
-if command -v fnm &> /dev/null; then
-  eval "$(fnm env --shell bash)"
-fi
-
 # Cross-Platform Homebrew (macOS Apple Silicon / macOS Intel / Linux)
 if [ -f "/opt/homebrew/bin/brew" ]; then
   eval "$(/opt/homebrew/bin/brew shellenv bash)"
@@ -93,7 +84,19 @@ elif [ -f "/home/linuxbrew/.linuxbrew/bin/brew" ]; then
   eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv bash)"
 fi
 
+# Load shared exports & aliases
+[ -f "$HOME/.exports" ] && source "$HOME/.exports"
+[ -f "$HOME/.aliases" ] && source "$HOME/.aliases"
+
+# FNM Initialization for Bash
+if command -v fnm &> /dev/null; then
+  eval "$(fnm env --shell bash)"
+fi
+
 # =========================
 # OH MY POSH PROMPT
 # =========================
-eval "$(oh-my-posh init bash --config "$OH_MY_POSH_THEME")"
+# Needs bash 4.2+ (macOS ships 3.2)
+if command -v oh-my-posh &> /dev/null && (( BASH_VERSINFO[0] * 100 + BASH_VERSINFO[1] >= 402 )); then
+  eval "$(oh-my-posh init bash --config "$OH_MY_POSH_THEME")"
+fi

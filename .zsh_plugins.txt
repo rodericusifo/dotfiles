@@ -1,18 +1,6 @@
-# Community Plugins
-zsh-users/zsh-syntax-highlighting
-zsh-users/zsh-autosuggestions
-Aloxaf/fzf-tab
-MichaelAquilina/zsh-you-should-use
-
-# OMZ Plugins
-getantidote/use-omz
-ohmyzsh/ohmyzsh path:lib
-ohmyzsh/ohmyzsh path:plugins/git
-ohmyzsh/ohmyzsh path:plugins/sudo
-ohmyzsh/ohmyzsh path:plugins/fzf
-ohmyzsh/ohmyzsh path:plugins/extract
-ohmyzsh/ohmyzsh path:plugins/copypath
-ohmyzsh/ohmyzsh path:plugins/copyfile
-ohmyzsh/ohmyzsh path:plugins/docker
-ohmyzsh/ohmyzsh path:plugins/docker-compose
-ohmyzsh/ohmyzsh path:plugins/kubectl
+# Urutan penting: fzf-tab -> autosuggestions -> syntax-highlighting (terakhir)
+mdumitru/git-aliases pin:c4cfe2cf5cf59a3da6bf3b735a20921a2c06c58d
+MichaelAquilina/zsh-you-should-use pin:5f3d129864ee4505043d88c3486224f1d75b692e
+Aloxaf/fzf-tab pin:24105b15714bfec37989ed5c5b6e60f572253019
+zsh-users/zsh-autosuggestions pin:85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5
+zsh-users/zsh-syntax-highlighting pin:018091c7374aaa1ff5dd352e9c180fbe3dcdab28
